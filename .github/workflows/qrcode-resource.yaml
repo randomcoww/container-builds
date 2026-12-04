@@ -56,7 +56,7 @@ jobs:
       TAGS_KEEP: 4
     runs-on: kaniko-${{ github.event.repository.name }}
     container:
-      image: ghcr.io/regclient/regctl:v0.11.7-alpine@sha256:e9e208e2420fbf9fd47ae24ad4dd4ac40089bd4ead05c1ecd763c43e24fd55b5
+      image: ghcr.io/regclient/regctl:v0.12.0-alpine@sha256:9e642a78893563b4c1d067b7bd2b633a49159811558028ac96218519eb211a24
     steps:
     - name: Remove old tags
       run: |
