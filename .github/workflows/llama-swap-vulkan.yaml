@@ -10,7 +10,7 @@ concurrency:
 env:
   TARGET: llama-swap-vulkan
   # renovate: datasource=docker depName=ghcr.io/mostlygeek/llama-swap versioning=regex:^unified-vulkan-(?<major>\d{4})-(?<minor>\d{2})-(?<patch>\d{2})$
-  LLAMA_SWAP_VERSION: unified-vulkan-2026-12-05
+  LLAMA_SWAP_VERSION: unified-vulkan-2026-12-06
   # renovate: datasource=github-releases depName=unslothai/llama.cpp versioning=regex:^b(?<minor>\d+)-(?<compatibility>.*)-.*$
   UNSLOTH_LLAMA_CPP_VERSION: b11030-mix-5ff778e
 
@@ -20,7 +20,7 @@ jobs:
   build:
     runs-on: kaniko-${{ github.event.repository.name }}
     container:
-      image: ghcr.io/osscontainertools/kaniko:v1.29.2-debug@sha256:b3cadc638a5b0a7e8ae7b3b76704821b2b5f191163222da401283541c8fa2d41
+      image: ghcr.io/osscontainertools/kaniko:v1.29.3-debug@sha256:b9229ece04c20943b9e18b01d7d9872ad65dcc633681a5109022f65b545c02a9
     permissions:
       contents: read
     steps:
