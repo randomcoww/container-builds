@@ -10,7 +10,7 @@ concurrency:
 env:
   TARGET: sunshine-desktop
   # renovate: datasource=github-releases depName=SunshineStream/Sunshine
-  SUNSHINE_VERSION: v2026.1212.170405
+  SUNSHINE_VERSION: v2026.1214.917
 
 jobs:
   build:
